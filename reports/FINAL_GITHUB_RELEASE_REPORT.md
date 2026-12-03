@@ -31,8 +31,8 @@ GitHub 仓库采用私有可见性。历史研究归档留在本地，由 phase1
 
 | 附件 | 字节 | SHA-256 |
 | --- | ---: | --- |
-| [wheelie-robot-rl-models-v1.0.zip](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/wheelie-robot-rl-models-v1.0.zip) | 8646295 | `1ae2cb4e903fb7ea56dac5f1ff1d3ceccb33cdf7597e961b55794501aeacd7e1` |
-| [Wheelie_Robot_RL_Final_Research_Report_CN.pdf](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/Wheelie_Robot_RL_Final_Research_Report_CN.pdf) | 2357824 | `68b711734b230b6a05f2171d37d0ab2ff82b9ceaeab49093f8f3e7b1c13ec5b3` |
-| [Wheelie_Robot_RL_Final_Showcase.mp4](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/Wheelie_Robot_RL_Final_Showcase.mp4) | 2437457 | `4ab6405779a3c920800aef2f561b3589e27af5a84e502cddc9c8f021acdf5175` |
-| [Final-Interactive-Complete.mp4](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/Final-Interactive-Complete.mp4) | 25048324 | `0b5865c562d031bdd5c61af3a525e85731a199e9ac00425113268c8afb3e4952` |
-| [checksums.sha256](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/checksums.sha256) | 414 | `7ebdf69ba08ec193859b3cbe067327942398195c85a657cbca5e9ce2e348ca9a` |
+| [wheelie-robot-rl-models-v1.0.zip](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/v1.0.0/wheelie-robot-rl-models-v1.0.zip) | 8646295 | `1ae2cb4e903fb7ea56dac5f1ff1d3ceccb33cdf7597e961b55794501aeacd7e1` |
+| [Wheelie_Robot_RL_Final_Research_Report_CN.pdf](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/v1.0.0/Wheelie_Robot_RL_Final_Research_Report_CN.pdf) | 2357824 | `68b711734b230b6a05f2171d37d0ab2ff82b9ceaeab49093f8f3e7b1c13ec5b3` |
+| [Wheelie_Robot_RL_Final_Showcase.mp4](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/v1.0.0/Wheelie_Robot_RL_Final_Showcase.mp4) | 2437457 | `4ab6405779a3c920800aef2f561b3589e27af5a84e502cddc9c8f021acdf5175` |
+| [Final-Interactive-Complete.mp4](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/v1.0.0/Final-Interactive-Complete.mp4) | 25048324 | `0b5865c562d031bdd5c61af3a525e85731a199e9ac00425113268c8afb3e4952` |
+| [checksums.sha256](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/v1.0.0/checksums.sha256) | 414 | `7ebdf69ba08ec193859b3cbe067327942398195c85a657cbca5e9ce2e348ca9a` |
