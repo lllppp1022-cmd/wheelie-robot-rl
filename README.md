@@ -60,3 +60,5 @@ Wide-range speed tracking, turns beyond 30°, and full-system learned-actuator t
 ## References
 
 Lorentz et al., *Heavy metal acrobatics: Learning dynamic control for skid-steer loaders*, Science Robotics. [Article DOI](https://doi.org/10.1126/scirobotics.aef0894) · [Dryad dataset](https://doi.org/10.5061/dryad.d7wm37qhh)
+
+Distribution assets are available under [GitHub Releases](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases).

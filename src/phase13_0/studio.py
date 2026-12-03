@@ -253,6 +253,7 @@ class Studio:
         self.last_frame=None
         self.viewport_size=DEFAULT_VIEW
         self.viewport_resize=None
+        self.closing=False
         self._layout()
         root.bind_class("WheelieKeys","<KeyPress>",self.key)
         if live_driving:
@@ -263,7 +264,7 @@ class Studio:
             for child in widget.winfo_children():bind_tree(child)
         bind_tree(root)
         root.protocol("WM_DELETE_WINDOW",self.close)
-        root.after(33,self.refresh)
+        self.refresh_job=root.after(33,self.refresh)
 
     def send(self,kind,args=None):self.worker.input.put((kind,args))
 
@@ -285,10 +286,10 @@ class Studio:
         self.update_drive_input()
 
     def check_focus(self,_event):
-        self.root.after_idle(self._release_if_unfocused)
+        if not self.closing:self.root.after_idle(self._release_if_unfocused)
 
     def _release_if_unfocused(self):
-        if self.root.focus_displayof() is None:
+        if not self.closing and self.root.focus_displayof() is None:
             self.release_controls()
             self.pressed_commands.clear()
 
@@ -297,6 +298,7 @@ class Studio:
         self.send("pause")
 
     def _resize_viewport(self,event):
+        if self.closing:return
         size=(event.width-2*VIEW_BORDER,event.height-2*VIEW_BORDER)
         if min(size)<2 or size==self.viewport_size:return
         self.viewport_size=size
@@ -507,6 +509,7 @@ class Studio:
         c.create_text(3,h-21,text=f"{lo:.2f}",fill=DIM,anchor="sw",font=("Consolas",8))
 
     def refresh(self):
+        if self.closing:return
         try:self.latest=self.worker.frames.get_nowait()
         except queue.Empty:pass
         d=self.latest
@@ -541,9 +544,13 @@ class Studio:
             self.viewport.itemconfigure(self.image_slot,image=self.picture)
             self.viewport.coords(self.image_slot,VIEW_BORDER+(w-img.width)//2,VIEW_BORDER+(h-img.height)//2)
             self._draw_plot(d.history)
-        self.root.after(25,self.refresh)
+        self.refresh_job=self.root.after(25,self.refresh)
 
     def close(self):
+        if self.closing:return
+        self.closing=True
+        self.root.after_cancel(self.refresh_job)
+        if self.viewport_resize is not None:self.root.after_cancel(self.viewport_resize)
         self.send("stop")
         self.root.after(50,self._finish)
 

@@ -32,13 +32,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 3117,
-      "sha256": "c632ce8e68b479c4effd3f79222dda3dae6b88813bc15f6a6a5b57ba2eff0734"
+      "bytes": 3239,
+      "sha256": "dc449bad84544622adc3e5c8085a2c912bad89f6ab227fef2ed574d74f6cabc1"
     },
     {
       "path": "README_CN.md",
-      "bytes": 2745,
-      "sha256": "621f423250a46313ff7153ce5c3a68c271d7b671402ebaa610b9d219a438d67f"
+      "bytes": 2875,
+      "sha256": "6aa1aa8db414afb3ab57a6da4212fdec75dfbfc05ba76d9d6621cc16db7b0ce2"
     },
     {
       "path": "REPRODUCTION_GUIDE.md",
@@ -357,8 +357,8 @@
     },
     {
       "path": "media/previews/forward_reverse.gif",
-      "bytes": 1054806,
-      "sha256": "b9a139b239e7863917ffcc427faf7f2cbe398b75613497fa96fe71504e002571"
+      "bytes": 886797,
+      "sha256": "0a5103ddf21b6d8f54b29acbb33a9d9eeb2c6bcdbb673417e004c12dfe5d5b9e"
     },
     {
       "path": "media/previews/interactive_studio.gif",
@@ -367,8 +367,8 @@
     },
     {
       "path": "media/previews/manifest.json",
-      "bytes": 2305,
-      "sha256": "c9d27d30e2f5552acda85a1e4d49eb4e37fc64a92e4b14988e0a30ceadb929cf"
+      "bytes": 2654,
+      "sha256": "852ab866e26689b5d164b5db74bf37d39abdf7d548f5a8eb65fc0267ee90199d"
     },
     {
       "path": "media/previews/swing_up.gif",
@@ -492,8 +492,8 @@
     },
     {
       "path": "reports/FINAL_GITHUB_RELEASE_REPORT.md",
-      "bytes": 3156,
-      "sha256": "bf7a3bb77667c3073a7a6e6875f1b45434b289179da09a38aae2e93dc38f4c45"
+      "bytes": 3322,
+      "sha256": "4f767a170c79078706fbb737f463d0e9d25967c95df8e792baa6e013b72fd3ed"
     },
     {
       "path": "reports/PROJECT_FINAL_RESEARCH_REPORT.md",
@@ -502,13 +502,13 @@
     },
     {
       "path": "reports/Wheelie_Robot_RL_Final_Research_Report_CN.docx",
-      "bytes": 2628301,
-      "sha256": "91ccec83b84c5ba7efbbebfe7cb3fdf59719e25613f7ba9fa7300c3d35a94224"
+      "bytes": 2628318,
+      "sha256": "5b44c701237b219a4de712ab5c1688e91976dd3ff786ebcc04ffb14df5fc9cf5"
     },
     {
       "path": "reports/Wheelie_Robot_RL_Final_Research_Report_CN.pdf",
-      "bytes": 2358019,
-      "sha256": "b8caecfa6ead35d861c97bb96d549c768de3d1766f45e7154a690f76cabdc59c"
+      "bytes": 2357824,
+      "sha256": "68b711734b230b6a05f2171d37d0ab2ff82b9ceaeab49093f8f3e7b1c13ec5b3"
     },
     {
       "path": "requirements.txt",
@@ -546,14 +546,84 @@
       "sha256": "32d43fd87738374a1acacacc0bbc8841fcfadf69984859886c7527bbaef8a0c1"
     },
     {
+      "path": "results/phase12_2/figures/free_running_horizons.png",
+      "bytes": 105221,
+      "sha256": "a18c5ca12a5388bf99669ebbca56c6573f54e13f8da4c64f7c871b9987c973a9"
+    },
+    {
+      "path": "results/phase12_2/figures/prediction_examples.png",
+      "bytes": 311043,
+      "sha256": "3d58bf52abf96b3cbbed606cc5426100d5bf7570de93b0e36e5f7045b7d75ec8"
+    },
+    {
+      "path": "results/phase12_2/figures/spatial_wheelie_comparison_snapshot.png",
+      "bytes": 155764,
+      "sha256": "a5157166b35058f08ec17be65790a6ae5198134632fede616a2711ee69c41466"
+    },
+    {
+      "path": "results/phase12_2/figures/two_wheel_balance_comparison_snapshot.png",
+      "bytes": 120701,
+      "sha256": "ac67bc5e6df25b4317334079d58eacc072b36b967aaccf73a5ed24c44274f77b"
+    },
+    {
       "path": "results/phase12_4_1/guard_selection/frozen_guards.json",
       "bytes": 4026,
       "sha256": "1412230733118db2ccf762f16b699190d0a1132e38bfecb3fa8f5ed993dc4163"
     },
     {
+      "path": "results/phase12_4_3/figures/full_task_low_speed_snapshot.png",
+      "bytes": 107893,
+      "sha256": "43a362246a857639088eb88a1e1605e653f2fee6e5d7273d69b16ce3e1bf63ac"
+    },
+    {
+      "path": "results/phase12_4_3/figures/horizons.png",
+      "bytes": 162109,
+      "sha256": "982f39dc4a066c9eae786bbe478fbdfa24f100582cdd31e84cf34eb2417a8b47"
+    },
+    {
+      "path": "results/phase12_4_3/figures/ppo_learning.png",
+      "bytes": 109459,
+      "sha256": "c9adb33ddbfde5f8321e69343ed665937a0d0da07def26f9c019121a7d9a367a"
+    },
+    {
       "path": "results/phase12_4_3/transfer/summary.csv",
       "bytes": 916,
       "sha256": "7f58e8cd6676280977836936961f3849eda5751a53a7ee51d1da22d647381635"
+    },
+    {
+      "path": "results/phase12_8/figures/Video-02.png",
+      "bytes": 98399,
+      "sha256": "052cdd37d7588022a6d08598b08db0b786ae764e11a544c325b880eb6d31b829"
+    },
+    {
+      "path": "results/phase12_8/figures/asym_attitude.png",
+      "bytes": 60892,
+      "sha256": "229002f43e2194f0050810ac98b178f7a02b4167f54432c3736f7e838b7236a5"
+    },
+    {
+      "path": "results/phase12_8/figures/formal_fixed.png",
+      "bytes": 27215,
+      "sha256": "0c436ce9b1413ef82d5c9e4643eef2fde9dfafe6575f4a3b4960fa91b8fe758f"
+    },
+    {
+      "path": "results/phase12_8/figures/heading.png",
+      "bytes": 109054,
+      "sha256": "df3d14b3eb29a6f2189361f5e85240a4c24f9bd254c746967565379c97eee4ed"
+    },
+    {
+      "path": "results/phase12_8/figures/impact.png",
+      "bytes": 28373,
+      "sha256": "d611210b6b4684d3c1157fb89d9609c91ba94cf9f414994ab03e8f6d5b95383a"
+    },
+    {
+      "path": "results/phase12_8/figures/long_speed.png",
+      "bytes": 67908,
+      "sha256": "5a8aa2df57ddfa3a24c5d407c58beab6e81a0efa06f6602771f9315afd3178fb"
+    },
+    {
+      "path": "results/phase12_8/figures/transfer_terrain.png",
+      "bytes": 24373,
+      "sha256": "e7eafef39ba41f8717bdaeb85cb0ab9e6db91fb5897a818d7711c52aa61a4c5e"
     },
     {
       "path": "results/phase13_0/evaluation.csv",
@@ -596,14 +666,54 @@
       "sha256": "6b71d02ad2d7a64f1b6adfd8dfa3134396096928421b1a88a3ebacfb452a6279"
     },
     {
+      "path": "results/phase13_0/studio_sessions/561e182aff6e/commands.json",
+      "bytes": 3145,
+      "sha256": "f37a7505da9e9c266d3fc302904bab67fb8182642aeefa959f6821c72813c57e"
+    },
+    {
+      "path": "results/phase13_0/studio_sessions/561e182aff6e/contacts.csv.gz",
+      "bytes": 59292,
+      "sha256": "6b4824622049e7bc1f847b4838a3a0e3e4e94e6077858145f6dc0a0225ac2561"
+    },
+    {
+      "path": "results/phase13_0/studio_sessions/561e182aff6e/meta.json",
+      "bytes": 1000,
+      "sha256": "6d66d0b5164d104cc5d292a9c595e82c6a27c35363e9f06ca2abc023dec07c78"
+    },
+    {
+      "path": "results/phase13_0/studio_sessions/561e182aff6e/poses.npz",
+      "bytes": 385337,
+      "sha256": "7026b4b832f2f55981215f1b2ff8023e036c85135e36515a2dfa3ba4d31bd522"
+    },
+    {
+      "path": "results/phase13_0/studio_sessions/561e182aff6e/trace.csv.gz",
+      "bytes": 1382954,
+      "sha256": "b2dc551d37656d67238174f313d21602b7abd7e3d40bb7a47833236d15c6d386"
+    },
+    {
+      "path": "results/phase13_0/studio_sessions/561e182aff6e/transitions.json",
+      "bytes": 6738,
+      "sha256": "b6e3dae005d3a4e3ecfa99baf41201726b331faebc7ec7e8333030348d25d105"
+    },
+    {
       "path": "run_phase13_0.py",
       "bytes": 4388,
       "sha256": "57b432f89883205cfafccbd1f69b47adbd5b57c0199815a6595e800822be6743"
     },
     {
+      "path": "scripts/v1_media.py",
+      "bytes": 4732,
+      "sha256": "f9d0b67b8e227d533e1d7e29243a76c5258119ba90fb13c4050a617f96f34b4c"
+    },
+    {
       "path": "scripts/v1_release.py",
-      "bytes": 6924,
-      "sha256": "fc19e14fe4b50283f19f6c5b51a35e2c13216c6c82c96e92b6ce712a79bf10fd"
+      "bytes": 7970,
+      "sha256": "cb066f26dd73d6ccde0972298e8e6b09ed2462d03947f7bcfc86cd5ce885703c"
+    },
+    {
+      "path": "scripts/v1_report.py",
+      "bytes": 5995,
+      "sha256": "e43acf300ba5353fe2d98e9c0655fed65588eecc3154e92b56d27f11bc714f96"
     },
     {
       "path": "src/actuators.py",
@@ -1597,8 +1707,8 @@
     },
     {
       "path": "src/phase13_0/studio.py",
-      "bytes": 28772,
-      "sha256": "67505d2ebdfbee90bb5ae45e061c8a540fdd53ba10cfb01365a44398ee61ee83"
+      "bytes": 29138,
+      "sha256": "e35882f7754ecc84410cc628a9482dd11756f13a36b67a962892abbf701f52b5"
     },
     {
       "path": "src/phase13_0/studio_demo.py",
@@ -1607,8 +1717,8 @@
     },
     {
       "path": "src/phase13_0/word.py",
-      "bytes": 1996,
-      "sha256": "2e4ca61a44d3c934c92efb855acc91a0b250283409e1d122bda46d657130485e"
+      "bytes": 2084,
+      "sha256": "923079c43dca44d4d475d0c890117e599c0ffa3493242c140ec86baf12300338"
     },
     {
       "path": "src/phase_ad/__init__.py",

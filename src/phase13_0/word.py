@@ -14,10 +14,11 @@ def build(source,dest):
     docx(dest,**data)
     d=Document(dest)
     career="career_word" in source.name
-    d.paragraphs[0].text=("项目技术介绍" if career else "综合科研报告")+"　/　PHASE 13.0"
+    version="FINAL RELEASE V1.0" if source.name=="v1_word_source.json" else "PHASE 13.0"
+    d.paragraphs[0].text=("项目技术介绍" if career else "综合科研报告")+"　/　"+version
     d.paragraphs[1].text=data["title"]
     d.paragraphs[3].text="Wheelie Robot RL  ·  20 kg MuJoCo 研究模型"
-    d.sections[0].header.paragraphs[0].text="WHEELIE ROBOT RL  /  PHASE 13.0   冻结策略与实时控制"
+    d.sections[0].header.paragraphs[0].text=f"WHEELIE ROBOT RL  /  {version}   冻结策略与实时控制"
     for p in d.paragraphs:
         if p.text.startswith("关键词"):p.text="关键词　MuJoCo、PPO、学习型执行器、差动转向、技能接管"
         if p.style.name=="Heading 1":p.paragraph_format.page_break_before=False

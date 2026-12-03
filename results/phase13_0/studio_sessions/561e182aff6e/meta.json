@@ -1,0 +1,21 @@
+{
+  "session": "561e182aff6e",
+  "model": "assets/mjcf/wheelie_robot_3d.xml",
+  "domain": "true",
+  "terrain": "Flat",
+  "seed": 2026,
+  "mode": "standard",
+  "end": "FOUR_WHEEL_STOP",
+  "failure": "",
+  "checkpoints": {
+    "A-Extended": "f0b3b37fbbc285c4b4c4e2747b2407f3d0af6e7fb9b79a480595e560fea7c397",
+    "V-Plus": "7dab064973b8ad891087c0206e913d928eb8fa5544cd85eb09a40f3ca1599324",
+    "Z-Star": "be23017db5ac055afe70118c28be653df3a859fb4292415f34f47e4db3967799",
+    "Turn-Mirrored": "817aa45d29acd42c7a34270ac56ffb9871e9e29a8daf1ea1f46114855cdcdb89",
+    "P2": "19a3d9c70974d7dc46b81cb3e3d5437dc088e85fb1b67fb4041f9266a71bfda4",
+    "SL-P5": "972822770feb02549282044f795efca0984b370e2b3b11f60873d73c8d6127da",
+    "SP-Terrain": "ca8698b74a39d2e6b6fea8efa2d81776e89866fe762d84b3fd5503cecb7bd108",
+    "V-Minus": "f77c7f4238446bd5bc751fdbdc8682a1b1ed8ac8b4eaa9ac0245a80450af7207",
+    "SP8-Single": "ad083e17cdcde4335dd0923f32b430b1aaa5dca9827ac56c7acaeea1290f150f"
+  }
+}

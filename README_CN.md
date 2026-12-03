@@ -58,3 +58,5 @@ Phase 12.4.3 的独立辨识实验将 2 秒递推 RMSE 从 1.691 降至 0.754 ra
 ## 参考论文
 
 Lorentz 等，*Heavy metal acrobatics: Learning dynamic control for skid-steer loaders*，Science Robotics。[论文 DOI](https://doi.org/10.1126/scirobotics.aef0894) · [Dryad 数据](https://doi.org/10.5061/dryad.d7wm37qhh)
+
+模型、完整交互视频和项目集锦见 [GitHub Releases](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases)。

@@ -20,7 +20,8 @@ BASE = (
     "requirements.txt", "environment.yml", "run_phase13_0.py",
     "FINAL_CAPABILITY_MATRIX.md", "FINAL_SYSTEM_ARCHITECTURE.md", "FINAL_POLICY_REGISTRY.json",
     "REPRODUCTION_GUIDE.md", "scripts/v1_release.py", "tests/test_phase13_0.py",
-    "media/previews/manifest.json",
+    "media/previews/manifest.json", "scripts/v1_media.py", "scripts/v1_report.py",
+    "results/phase12_4_3/figures/horizons.png",
     "docs/INSTALLATION.md", "docs/REPRODUCTION_GUIDE.md", "docs/INTERACTIVE_CONTROL_GUIDE.md",
     "docs/PHASE13_0_CONTROL_AND_REPLAY.md", "docs/POLICY_REGISTRY.md", "docs/SYSTEM_ARCHITECTURE.md",
     "docs/KNOWN_LIMITATIONS.md", "docs/THIRD_PARTY_NOTICES.md",
@@ -105,6 +106,18 @@ def snapshot(destination):
     names.update(p.relative_to(ROOT).as_posix() for p in (ROOT / "career").glob("*.md"))
     names.update(p.relative_to(ROOT).as_posix() for p in (ROOT / "src/phase13_0").glob("*.py"))
     names.add("media/figures/final/GUI-v1.png")
+    report = ROOT / "reports/PROJECT_FINAL_RESEARCH_REPORT.md"
+    names.update(re.findall(r"\]\(\.\./(results/[^)]+\.png)\)", report.read_text(encoding="utf-8")))
+    interactive = ROOT / "media/videos/final/Final-Interactive-Complete.json"
+    if interactive.is_file():
+        entry = json.loads(interactive.read_text(encoding="utf-8"))
+        evidence = Path(entry["source"])
+        if not evidence.is_relative_to("results/phase13_0/studio_sessions") or ".." in evidence.parts:
+            raise ValueError("Interactive evidence is outside the session directory")
+        if not entry["passed"] or sha(ROOT / evidence / "trace.csv.gz") != entry["trace_sha256"]:
+            raise ValueError("Interactive evidence checksum mismatch")
+        names.update((evidence / n).as_posix() for n in ("trace.csv.gz", "poses.npz", "transitions.json",
+                                                        "commands.json", "contacts.csv.gz", "meta.json"))
     extra = ROOT / "configs/release/runtime_files.txt"
     if extra.exists():
         names.add(extra.relative_to(ROOT).as_posix())

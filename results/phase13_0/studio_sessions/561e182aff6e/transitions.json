@@ -1,0 +1,191 @@
+[
+  {
+    "time": 0.0,
+    "old_state": "FOUR_WHEEL_REST",
+    "state": "SWING_UP",
+    "old_policy": "idle",
+    "policy": "P2",
+    "before": "56fba9f0e56581b6730d312581f9cfca3189f1045f358040af9790479b536000",
+    "after": "56fba9f0e56581b6730d312581f9cfca3189f1045f358040af9790479b536000"
+  },
+  {
+    "time": 0.7400000000000005,
+    "old_state": "SWING_UP",
+    "state": "CAPTURE",
+    "old_policy": "P2",
+    "policy": "Z-Star",
+    "before": "3a93985ef48e8f8ce591be693b157de2c5cb3645a557d288bf7641c6565fd7ee",
+    "after": "3a93985ef48e8f8ce591be693b157de2c5cb3645a557d288bf7641c6565fd7ee"
+  },
+  {
+    "time": 3.399999999999847,
+    "old_state": "CAPTURE",
+    "state": "BALANCE",
+    "old_policy": "Z-Star",
+    "policy": "Z-Star",
+    "before": "ccec1e44a955d5eac23a3770cfc64767c07e290ca4557a27e19cd668baf18623",
+    "after": "ccec1e44a955d5eac23a3770cfc64767c07e290ca4557a27e19cd668baf18623"
+  },
+  {
+    "time": 3.5599999999998295,
+    "old_state": "BALANCE",
+    "state": "BRAKING",
+    "old_policy": "Z-Star",
+    "policy": "Z-Star",
+    "before": "1eef69a509f808b10f6fd1c4f2ad4b81e398eb2bd0d06a413f8b85341fbcc271",
+    "after": "1eef69a509f808b10f6fd1c4f2ad4b81e398eb2bd0d06a413f8b85341fbcc271"
+  },
+  {
+    "time": 5.059999999999665,
+    "old_state": "BRAKING",
+    "state": "BALANCE",
+    "old_policy": "Z-Star",
+    "policy": "Z-Star",
+    "before": "aa2e1a67cd57f60c57ac192ff6c9d520c5fb0f64e7fc045ba92aeb80d94c4083",
+    "after": "aa2e1a67cd57f60c57ac192ff6c9d520c5fb0f64e7fc045ba92aeb80d94c4083"
+  },
+  {
+    "time": 5.1799999999996515,
+    "old_state": "BALANCE",
+    "state": "FORWARD_TRAVEL",
+    "old_policy": "Z-Star",
+    "policy": "V-Plus",
+    "before": "c5526c4523912fcecff7e1c370a5f3ad43d57b08f0ed426ac7cc2b88ac9cce17",
+    "after": "c5526c4523912fcecff7e1c370a5f3ad43d57b08f0ed426ac7cc2b88ac9cce17"
+  },
+  {
+    "time": 7.499999999999396,
+    "old_state": "FORWARD_TRAVEL",
+    "state": "TURN_PREP",
+    "old_policy": "V-Plus",
+    "policy": "SP-Terrain",
+    "before": "b6c7dc201530d2f71a4ef6aded7dd971a39a19e840d3861b76f2f32ccda0ca16",
+    "after": "b6c7dc201530d2f71a4ef6aded7dd971a39a19e840d3861b76f2f32ccda0ca16"
+  },
+  {
+    "time": 7.519999999999394,
+    "old_state": "TURN_PREP",
+    "state": "TURN_LEFT",
+    "old_policy": "SP-Terrain",
+    "policy": "Turn-Mirrored",
+    "before": "96a0a6c9ed2db9938ed07985a70f11ab381b6bf91ae399cba9803473f6bf029b",
+    "after": "96a0a6c9ed2db9938ed07985a70f11ab381b6bf91ae399cba9803473f6bf029b"
+  },
+  {
+    "time": 18.60000000000057,
+    "old_state": "TURN_LEFT",
+    "state": "BRAKING",
+    "old_policy": "Turn-Mirrored",
+    "policy": "Z-Star",
+    "before": "e6d87eccdd8764ea31386389a08d77f043e65226805ce7062b494cd3a479f1ae",
+    "after": "e6d87eccdd8764ea31386389a08d77f043e65226805ce7062b494cd3a479f1ae"
+  },
+  {
+    "time": 21.879999999998752,
+    "old_state": "BRAKING",
+    "state": "BALANCE",
+    "old_policy": "Z-Star",
+    "policy": "Z-Star",
+    "before": "9cd35831ce29db00ba6c8520b68a4540d3993df67e661f30f7412a5be8b10710",
+    "after": "9cd35831ce29db00ba6c8520b68a4540d3993df67e661f30f7412a5be8b10710"
+  },
+  {
+    "time": 22.019999999998674,
+    "old_state": "BALANCE",
+    "state": "FORWARD_TRAVEL",
+    "old_policy": "Z-Star",
+    "policy": "V-Plus",
+    "before": "e08e50533febe302e1883598f025f08e9159db4c242e956a7472baa35619b941",
+    "after": "e08e50533febe302e1883598f025f08e9159db4c242e956a7472baa35619b941"
+  },
+  {
+    "time": 24.47999999999731,
+    "old_state": "FORWARD_TRAVEL",
+    "state": "TURN_PREP",
+    "old_policy": "V-Plus",
+    "policy": "SP-Terrain",
+    "before": "6cca24b9cf3edd364cace3645c86640c25a2cfa2bfbb5dae6737f40eac2c7262",
+    "after": "6cca24b9cf3edd364cace3645c86640c25a2cfa2bfbb5dae6737f40eac2c7262"
+  },
+  {
+    "time": 24.4999999999973,
+    "old_state": "TURN_PREP",
+    "state": "TURN_RIGHT",
+    "old_policy": "SP-Terrain",
+    "policy": "Turn-Mirrored",
+    "before": "933a16b3be293f994051fb491152ce640f340521e69581a71b430787a65f77ce",
+    "after": "933a16b3be293f994051fb491152ce640f340521e69581a71b430787a65f77ce"
+  },
+  {
+    "time": 35.63999999999759,
+    "old_state": "TURN_RIGHT",
+    "state": "BRAKING",
+    "old_policy": "Turn-Mirrored",
+    "policy": "Z-Star",
+    "before": "f3c3872f52ce8ec35829b9c228992c5416ef889fbc0ab0519bd455af82ecb275",
+    "after": "f3c3872f52ce8ec35829b9c228992c5416ef889fbc0ab0519bd455af82ecb275"
+  },
+  {
+    "time": 38.580000000001185,
+    "old_state": "BRAKING",
+    "state": "BALANCE",
+    "old_policy": "Z-Star",
+    "policy": "Z-Star",
+    "before": "c6d2382c04a8587bdecab29e96b4a435d5d3d735c8afcdbb662d0758235de563",
+    "after": "c6d2382c04a8587bdecab29e96b4a435d5d3d735c8afcdbb662d0758235de563"
+  },
+  {
+    "time": 38.70000000000133,
+    "old_state": "BALANCE",
+    "state": "REVERSE_TRAVEL",
+    "old_policy": "Z-Star",
+    "policy": "V-Minus",
+    "before": "ba659f2cae0b6b546f249a4319d67a2a0def23756b2248bcf0bc2fd706c6606b",
+    "after": "ba659f2cae0b6b546f249a4319d67a2a0def23756b2248bcf0bc2fd706c6606b"
+  },
+  {
+    "time": 41.280000000004485,
+    "old_state": "REVERSE_TRAVEL",
+    "state": "BRAKING",
+    "old_policy": "V-Minus",
+    "policy": "Z-Star",
+    "before": "ec00f52b73ce29a8fc881e94e90cfb801d0243e4c14f98a146fa1900a6aa68e9",
+    "after": "ec00f52b73ce29a8fc881e94e90cfb801d0243e4c14f98a146fa1900a6aa68e9"
+  },
+  {
+    "time": 45.52000000000967,
+    "old_state": "BRAKING",
+    "state": "BALANCE",
+    "old_policy": "Z-Star",
+    "policy": "Z-Star",
+    "before": "dfe38719dd5118a62ee6860b9f783a78b17cf9ba6b5e40c10e3123929e5f22b9",
+    "after": "dfe38719dd5118a62ee6860b9f783a78b17cf9ba6b5e40c10e3123929e5f22b9"
+  },
+  {
+    "time": 45.68000000000986,
+    "old_state": "BALANCE",
+    "state": "BRAKING",
+    "old_policy": "Z-Star",
+    "policy": "Z-Star",
+    "before": "5271cce857a3e4faad36c1b708449ab36e9d74c4e575ef9d332fdc22f0b4e178",
+    "after": "5271cce857a3e4faad36c1b708449ab36e9d74c4e575ef9d332fdc22f0b4e178"
+  },
+  {
+    "time": 47.180000000011695,
+    "old_state": "BRAKING",
+    "state": "ACTIVE_LANDING",
+    "old_policy": "Z-Star",
+    "policy": "SL-P5",
+    "before": "9034b9e36079d22d7a7627332593c0eba6e0edb84c87486185a0d34e40f95c73",
+    "after": "9034b9e36079d22d7a7627332593c0eba6e0edb84c87486185a0d34e40f95c73"
+  },
+  {
+    "time": 49.840000000014946,
+    "old_state": "ACTIVE_LANDING",
+    "state": "FOUR_WHEEL_STOP",
+    "old_policy": "SL-P5",
+    "policy": "idle",
+    "before": "74504ed07ba303082601e32499475eaae4402b3345fc5aa571c4aa0e6fc04a31",
+    "after": "74504ed07ba303082601e32499475eaae4402b3345fc5aa571c4aa0e6fc04a31"
+  }
+]
