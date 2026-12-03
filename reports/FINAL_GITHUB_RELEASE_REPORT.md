@@ -18,7 +18,21 @@ GitHub 仓库采用私有可见性。历史研究归档留在本地，由 phase1
 | 第三方许可 | 已记录依赖及来源。项目自有资产公开授权待确认，仓库为私有 | PARTIAL | [许可说明](../docs/THIRD_PARTY_NOTICES.md) |
 | 自动化回归 | 本地研究 488 项，干净发布目录 11 项 | PASS | 本地测试日志 |
 | GitHub 仓库 | 已通过认证账号创建私有仓库 | PASS | [仓库](https://github.com/lllppp1022-cmd/wheelie-robot-rl) |
-| GitHub Release 和下载 | 结果见正式 Release 及本地最终验收记录 | NOT RUN | [Release 列表](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases) |
-| 远程克隆复现 | 独立克隆通过快速任务和 11 项测试。脚本通过真实窗口验证键盘、暂停恢复和地形及后端切换 | PASS | 干净 Windows venv |
+| GitHub Release 和下载 | 正式发布 v1.0.0，五个附件重新下载并逐个匹配 SHA-256 | PASS | [GitHub Release](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/tag/v1.0.0) |
+| 远程克隆复现 | 独立克隆通过快速任务和 11 项测试。通过真实窗口验证键盘、暂停恢复、地形及后端切换。下载的模型包通过安装校验和 CPU 起立着陆 | PASS | 干净 Windows venv |
 | 求职材料 | 已填写私有仓库链接、历史定量结果和仿真边界 | PASS | [证据索引](../career/PROJECT_EVIDENCE_INDEX.md) |
 | 新增 PPO 步数 | 0 | PASS | 模型清单 |
+
+## 发布版本和附件
+
+- 标签为 `v1.0.0`，发布提交为 `529adc7e0da5f426e1df4af03fe9a6920b3a3217`。
+- 发布快照包括 366 个白名单源文件，共 34,954,133 字节，另含生成的快照清单。
+- 发布仓库为私有。等待项目权利人确认公开许可。
+
+| 附件 | 字节 | SHA-256 |
+| --- | ---: | --- |
+| [wheelie-robot-rl-models-v1.0.zip](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/wheelie-robot-rl-models-v1.0.zip) | 8646295 | `1ae2cb4e903fb7ea56dac5f1ff1d3ceccb33cdf7597e961b55794501aeacd7e1` |
+| [Wheelie_Robot_RL_Final_Research_Report_CN.pdf](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/Wheelie_Robot_RL_Final_Research_Report_CN.pdf) | 2357824 | `68b711734b230b6a05f2171d37d0ab2ff82b9ceaeab49093f8f3e7b1c13ec5b3` |
+| [Wheelie_Robot_RL_Final_Showcase.mp4](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/Wheelie_Robot_RL_Final_Showcase.mp4) | 2437457 | `4ab6405779a3c920800aef2f561b3589e27af5a84e502cddc9c8f021acdf5175` |
+| [Final-Interactive-Complete.mp4](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/Final-Interactive-Complete.mp4) | 25048324 | `0b5865c562d031bdd5c61af3a525e85731a199e9ac00425113268c8afb3e4952` |
+| [checksums.sha256](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/download/untagged-71c8f288fdc4c0d43ed7/checksums.sha256) | 414 | `7ebdf69ba08ec193859b3cbe067327942398195c85a657cbca5e9ce2e348ca9a` |
