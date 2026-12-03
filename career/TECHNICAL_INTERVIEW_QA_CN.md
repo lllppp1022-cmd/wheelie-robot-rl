@@ -48,4 +48,4 @@ V1、V2 和 True Synthetic 是仿真模型。等预算继续训练与无 True �
 
 大角度转向、带速着陆和高速连续跟踪需独立数据与评估，发布版对此保留明确的科研标记。
 
-[Wheelie Robot RL · GitHub](https://github.com/lllppp1022-cmd/wheelie-robot-rl)（私有仓库，需要访问权限）
+[Wheelie Robot RL · GitHub](https://github.com/lllppp1022-cmd/wheelie-robot-rl)

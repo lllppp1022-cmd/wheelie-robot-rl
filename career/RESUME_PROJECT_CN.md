@@ -13,4 +13,4 @@
 
 项目从非线性执行器辨识入手，建立了两种学习型后端及 True Synthetic 参考模型。为起立、双轮控制、转向和主动着陆训练独立 PPO Actor。发布版冻结权重，由一个物理实例运行。已知平坦接近段的转向越障严格结果为 12/20。对照保留了 45° 转向和接触冲量未达标的工况。
 
-[Wheelie Robot RL · GitHub](https://github.com/lllppp1022-cmd/wheelie-robot-rl)（私有仓库，需要访问权限）
+[Wheelie Robot RL · GitHub](https://github.com/lllppp1022-cmd/wheelie-robot-rl)

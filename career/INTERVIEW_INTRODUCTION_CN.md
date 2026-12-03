@@ -9,4 +9,4 @@
 - 对称及差动模式共享四轮独立执行器链，冻结 WheelPD 将参考轮速转换为轮端扭矩。
 - 用同一个 MuJoCo 实例保存 qpos、qvel、控制动作、接触子步和 XYZ 轨迹。
 
-[Wheelie Robot RL · GitHub](https://github.com/lllppp1022-cmd/wheelie-robot-rl)（私有仓库，需要访问权限）
+[Wheelie Robot RL · GitHub](https://github.com/lllppp1022-cmd/wheelie-robot-rl)

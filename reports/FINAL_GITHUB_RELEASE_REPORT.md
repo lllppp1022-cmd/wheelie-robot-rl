@@ -1,6 +1,6 @@
 # Wheelie Robot RL v1.0 发布核验
 
-GitHub 仓库采用私有可见性。历史研究归档留在本地，由 phase13.0-rc1 及 Phase 12 系列标签保留。发布快照采用明确的文件白名单，见 configs/release/snapshot.json。
+GitHub 仓库初次发布时采用私有可见性，经授权后已切换为公开。历史研究归档留在本地，由 phase13.0-rc1 及 Phase 12 系列标签保留。发布快照采用明确的文件白名单，见 configs/release/snapshot.json。
 
 | 项目 | 实测结果 | 状态 | 证据 |
 | --- | --- | --- | --- |
@@ -15,19 +15,19 @@ GitHub 仓库采用私有可见性。历史研究归档留在本地，由 phase1
 | 环境配置与干净环境 | Windows Python 3.11.17、Tk 8.6，独立 venv 从 requirements.txt 安装，干净快照运行 CPU 起立与着陆 | PASS | [复现说明](../docs/REPRODUCTION_GUIDE.md) |
 | 大文件审计 | 检查 17,186 个历史 Git blob，无达到 100 MiB 的单一对象。发布仓库不继承大体积研究历史 | PASS | 本地历史审计 |
 | 敏感信息审计 | 9,258 个历史文本 blob 的已知凭据格式扫描未命中，发现 1 个含本地用户路径的历史文件。轻量快照独立检查 | PASS | 本地历史审计 |
-| 第三方许可 | 已记录依赖及来源。项目自有资产公开授权待确认，仓库为私有 | PARTIAL | [许可说明](../docs/THIRD_PARTY_NOTICES.md) |
+| 第三方许可 | 已记录依赖及来源。项目自有资产已获公开授权，仓库目前未附开源许可证 | PARTIAL | [许可说明](../docs/THIRD_PARTY_NOTICES.md) |
 | 自动化回归 | 本地研究 488 项，干净发布目录 11 项 | PASS | 本地测试日志 |
-| GitHub 仓库 | 已通过认证账号创建私有仓库 | PASS | [仓库](https://github.com/lllppp1022-cmd/wheelie-robot-rl) |
+| GitHub 仓库 | 通过未登录访问验证仓库已公开 | PASS | [仓库](https://github.com/lllppp1022-cmd/wheelie-robot-rl) |
 | GitHub Release 和下载 | 正式发布 v1.0.0，五个附件重新下载并逐个匹配 SHA-256 | PASS | [GitHub Release](https://github.com/lllppp1022-cmd/wheelie-robot-rl/releases/tag/v1.0.0) |
 | 远程克隆复现 | 独立克隆通过快速任务和 11 项测试。通过真实窗口验证键盘、暂停恢复、地形及后端切换。下载的模型包通过安装校验和 CPU 起立着陆 | PASS | 干净 Windows venv |
-| 求职材料 | 已填写私有仓库链接、历史定量结果和仿真边界 | PASS | [证据索引](../career/PROJECT_EVIDENCE_INDEX.md) |
+| 求职材料 | 已填写公开仓库链接、历史定量结果和仿真边界 | PASS | [证据索引](../career/PROJECT_EVIDENCE_INDEX.md) |
 | 新增 PPO 步数 | 0 | PASS | 模型清单 |
 
 ## 发布版本和附件
 
 - 标签为 `v1.0.0`，发布提交为 `529adc7e0da5f426e1df4af03fe9a6920b3a3217`。
 - 发布快照包括 366 个白名单源文件，共 34,954,133 字节，另含生成的快照清单。
-- 发布仓库为私有。等待项目权利人确认公开许可。
+- 仓库和 Release 已公开，历史研究归档保留在本地。
 
 | 附件 | 字节 | SHA-256 |
 | --- | ---: | --- |
