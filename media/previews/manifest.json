@@ -1,0 +1,65 @@
+{
+  "clips": [
+    {
+      "preview": "media/previews/swing_up.gif",
+      "source": "media/videos/final/Final-Video-01.mp4",
+      "starts_at": 0,
+      "duration": 8,
+      "sha256": "85c39ae0f82f5faf51ac09673859bdd96584597ac562dceacd076e1bac58bfe4"
+    },
+    {
+      "preview": "media/previews/balance.gif",
+      "source": "media/videos/final/Final-Video-01.mp4",
+      "starts_at": 3,
+      "duration": 6,
+      "sha256": "fafe726b2e1beebd486d46f1188a54374ffa5dc94ac44b9fbd899825e2ce9b02"
+    },
+    {
+      "preview": "media/previews/forward_reverse.gif",
+      "source": "media/videos/final/Final-Video-01.mp4",
+      "starts_at": 11,
+      "duration": 8,
+      "sha256": "b9a139b239e7863917ffcc427faf7f2cbe398b75613497fa96fe71504e002571"
+    },
+    {
+      "preview": "media/previews/differential_turning.gif",
+      "source": "media/videos/final/Final-Video-03.mp4",
+      "starts_at": 10,
+      "duration": 9,
+      "sha256": "40ad48e27203ff457ccc03bb13f5c9f42473a61d1d7212ea680f84c59e8a5f09"
+    },
+    {
+      "preview": "media/previews/complex_terrain.gif",
+      "source": "media/videos/final/Final-Video-04.mp4",
+      "starts_at": 14,
+      "duration": 9,
+      "sha256": "a6113a2a6ffe21bfb36babc25a55d537b127c6999c338d2e73907e40bb754049"
+    },
+    {
+      "preview": "media/previews/asymmetric_terrain.gif",
+      "source": "media/videos/final/Final-Video-05.mp4",
+      "starts_at": 14,
+      "duration": 9,
+      "sha256": "f622a0716252ea06e73bb7a9e6626171e6aefd5802eda9f6f158f7947d3455d9"
+    },
+    {
+      "preview": "media/previews/active_landing.gif",
+      "source": "media/videos/final/Final-Video-08.mp4",
+      "starts_at": 5,
+      "duration": 8,
+      "sha256": "1bf5d6c4906b7cf6d0934aaea775bccfe6839046a37a56c9a233886378c5fa23"
+    },
+    {
+      "preview": "media/previews/interactive_studio.gif",
+      "source": "media/videos/final/Final-Interactive-Complete.mp4",
+      "starts_at": 39,
+      "duration": 9,
+      "sha256": "1f63f8c67b77552d1903ebd0e3d1e9def17aed0c62385cb9b922390b772a2cce"
+    }
+  ],
+  "montage": "Wheelie_Robot_RL_Final_Showcase.mp4",
+  "frames": 1650,
+  "duration": 66.0,
+  "sha256": "624ef57e3bc22f368988ceff699555dd642587846329051fdae6b16ce64cc149",
+  "different_episodes": true
+}

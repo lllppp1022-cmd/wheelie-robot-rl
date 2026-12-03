@@ -1,0 +1,19 @@
+{
+  "version": "phase12.4-supplemental-early-window-v1",
+  "policy_group": "S3",
+  "policy_checkpoint": "last.zip",
+  "policy_seed": 42,
+  "balance_seed": 42,
+  "pitch_min_deg": 13.0,
+  "pitch_max_deg": 17.8,
+  "rate_min": 1.25,
+  "rate_max": 1.90,
+  "speed_max": 0.14,
+  "max_pending": 1.0,
+  "max_reference": 10.5,
+  "reference_upper_rad_s": -2.7,
+  "previous_command_min": 0.84,
+  "dwell": 1,
+  "holdout_seed": 670337,
+  "purpose": "Supplementary evaluation of an early rising branch suggested by real swing-up development endpoints. Does not replace the main frozen rule."
+}

@@ -1,0 +1,12 @@
+阶段,成果,报告
+12.0–12.1,机械建模及物理可行性,PHASE12_0_1_FINAL_REPORT.md
+12.2,非线性执行器辨识及闭环验证,PHASE12_2_FINAL_REPORT.md
+12.3,带学习型执行器的纯 PPO 双轮平衡,PHASE12_3_FINAL_REPORT.md
+12.4,自然四轮起立及技能接管,PHASE12_4_FINAL_REPORT.md
+12.4.1–12.4.3,末态捕获、起立与任务相关执行器再辨识,PHASE12_4_3_FINAL_REPORT.md
+12.4.4,Z-Star 零速稳定与动态制动,PHASE12_4_4_FINAL_REPORT.md
+12.5A–12.5A-R2,正负固定速度、条件化速度及地形实验,PHASE12_5AR2_FINAL_REPORT.md
+12.5–12.6 AD,平地及 5 mm 纵向粗糙地形完整任务各 3/3,PHASE_AD_FINAL_REPORT.md
+12.7,三维组合地形开发 20/20，三个地形续训种子合计 54/60,PHASE12_7_FINAL_REPORT.md
+12.8,原生三维差动，独立 ±30° 各 20/20，配对着陆冲量下降 7.5%,PHASE12_8_FINAL_REPORT.md
+13.0,冻结权重实时操作及发布回归,PHASE13_0_RELEASE_REPORT.md

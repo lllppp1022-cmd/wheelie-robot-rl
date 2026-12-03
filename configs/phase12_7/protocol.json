@@ -1,0 +1,48 @@
+{
+  "development_seed": 1271,
+  "formal_seeds": [
+    42,
+    73,
+    2026
+  ],
+  "pilot_steps": 16384,
+  "main_stages": [
+    "zero-speed-refinement",
+    "ramp-train",
+    "mixed-terrain",
+    "landing-impact",
+    "spatial-terrain"
+  ],
+  "main_steps": 131072,
+  "extensions": {
+    "T-Contact": 524288,
+    "SL-Extended": 524288,
+    "A-Extended": 524288
+  },
+  "environment_count": 2,
+  "holdout_seed": 127030,
+  "final_course": {
+    "start_m": 1.15,
+    "finish_m": 4.65,
+    "exit_margin_m": 0.3,
+    "ramp_max_grade_deg": 3,
+    "rounded_bump_height_m": 0.01
+  },
+  "braking": {
+    "consecutive_ticks": 75,
+    "speed_mps": 0.05
+  },
+  "impact": {
+    "force_N": 2,
+    "window_s": 0.12,
+    "dt_s": [
+      0.002,
+      0.001,
+      0.0005
+    ]
+  },
+  "formal_system": {
+    "fixed_landing_seed": 1271,
+    "initial_states": 20
+  }
+}

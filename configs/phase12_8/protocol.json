@@ -1,0 +1,46 @@
+{
+  "nominal": {
+    "mass_kg": 20,
+    "wheel_radius_m": 0.1,
+    "wheelbase_m": 0.4,
+    "track_m": 0.415,
+    "control_dt_s": 0.02,
+    "integration_dt_s": 0.002,
+    "torque_limit_nm": 6
+  },
+  "developers": {
+    "train_seed": 1281,
+    "actuator_training_seed": 12833,
+    "formal_seeds": [
+      42,
+      73,
+      2026
+    ],
+    "parallel_environments": 2
+  },
+  "recommended_thresholds": {
+    "turn_terminal_deg": 10,
+    "turn_joint_fraction": 0.8,
+    "landing_final_speed_m_s": 0.05,
+    "landing_settle_s": 2,
+    "landing_impulse_Ns": 10,
+    "landing_peak_N": 800,
+    "landing_precontact_m_s": 0.8
+  },
+  "schedules": {
+    "terrain_holdout_geometries": 42,
+    "paired_landing_starts_per_speed": 8,
+    "paired_transfer_trials_per_cell": 4,
+    "formal_system_cases_per_seed": 20,
+    "nominal_development_system_repeats": 5
+  },
+  "contact": {
+    "measurement_window_s": 0.12,
+    "candidate_dts_s": [
+      0.002,
+      0.001,
+      0.0005
+    ],
+    "onset_n": 2
+  }
+}

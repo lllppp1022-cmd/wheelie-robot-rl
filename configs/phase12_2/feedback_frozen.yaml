@@ -1,0 +1,50 @@
+{
+  "gain": [
+    -5.465766247275838,
+    -0.6949512681528637,
+    -1.8452529214789337,
+    0.8098526055827001,
+    1.5141372064520908,
+    0.4532125476821554,
+    0.3959445046079209,
+    0.34208944171794964
+  ],
+  "legacy": [
+    -5.385136806751908,
+    -0.7183674502383213,
+    -0.8674363355178473
+  ],
+  "scale": 1.0,
+  "equilibrium_rad": 0.5222124827022369,
+  "linear_radius": 0.9771695218283382,
+  "wheelie_segments": [
+    [
+      0.9,
+      13
+    ],
+    [
+      -1.0,
+      12
+    ],
+    [
+      0.0,
+      21
+    ]
+  ],
+  "development_support_steps": 519,
+  "rejected_two_pulse": {
+    "first": -0.8,
+    "second": 0.65,
+    "first_ticks": 24,
+    "switch_tick": 39
+  },
+  "development_settings": {
+    "two_pulse_candidates": 240,
+    "accepted_two_pulse_states": 0,
+    "three_segment_candidate_states": 1050,
+    "chosen_state_deg": 30.0587,
+    "chosen_state_pitch_rate_rad_s": 0.9583,
+    "chosen_state_velocity_m_s": 0.0002783,
+    "criterion": "closest state followed by at least 10 s of contiguous support on development plant"
+  }
+}

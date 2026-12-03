@@ -1,0 +1,31 @@
+{
+  "model": "Spatial 3D",
+  "control_dt_seconds": 0.02,
+  "actuator_default": "true",
+  "operator_default": "standard",
+  "verified_speed_commands_m_s": [
+    -0.2,
+    0,
+    0.2
+  ],
+  "standard_turn_deg": [
+    -30,
+    30
+  ],
+  "research_turn_deg": [
+    -45,
+    45
+  ],
+  "brake_dwell_ticks": 75,
+  "brake_speed_m_s": 0.05,
+  "landing_stable_ticks": 100,
+  "low_impact_targets": {
+    "peak_N": 800,
+    "impulse_Ns": 10
+  },
+  "evaluation_seeds": {
+    "development_start": 13070,
+    "release_physics_start": 13100,
+    "release_initial_speed_start": 131150
+  }
+}

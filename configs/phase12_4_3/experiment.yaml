@@ -1,0 +1,39 @@
+version: phase12.4.3
+identification:
+  command_features: [current_command, prior_internal_reference_speed]
+  label: internal_reference_speed
+  history_points: 30
+  history_stride: 3
+  hidden_sizes: [32, 32, 32]
+  activation: SoftSign
+  control_period_s: 0.02
+  update_budget: 420
+  seed: [42, 73, 2026]
+  ablations: [M00, M10, M01, M11]
+  original_steps: 10
+  improved_steps: [10, 25, 50]
+  validation_horizon_steps: 100
+ppo:
+  seeds: [42, 73, 2026]
+  new_steps: 262144
+  natural_ground_fraction: 1.0
+  capture_profile_selection: least physical cost within five percentage points of best development score
+  train_groups: [P1, P2, P3, R01, R11]
+  initial_policy: phase12.4.2 S2-FT best
+  guard: frozen sim_rise
+  evaluation_seed: 12439071
+  test_initial_states_per_seed: 30
+  nominal_seconds: 60
+randomization:
+  extra_input_delay_ticks: [0, 1, 2]
+  output_gain: [0.90, 1.10]
+  total_mass_kg: [18.0, 22.0]
+  ballast_offset_m: [-0.005, 0.005]
+  friction: [0.80, 1.00]
+low_speed:
+  target_m_s: 0.0
+  policy_seed: 42
+  new_steps: 65536
+  tail_window_s: 5.0
+  speed_rmse_m_s: 0.10
+  pitch_rmse_deg: 3.0

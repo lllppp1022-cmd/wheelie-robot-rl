@@ -1,0 +1,55 @@
+{
+  "parent": "82b5732",
+  "seed": {
+    "train": 12571001,
+    "development": 12572001,
+    "validation": 12573001,
+    "test": 12574001,
+    "diagnostic": 12575001,
+    "disturbance": 12576001
+  },
+  "seeds": [
+    42,
+    73,
+    2026
+  ],
+  "development_seed": 1701,
+  "goal_scale": 0.2,
+  "velocity_scale": 0.35,
+  "training": {
+    "quick": 4096,
+    "pilot": 65536,
+    "ideal": 262144,
+    "fixed": 262144,
+    "conditioned": 262144,
+    "extension": 524288,
+    "rollout": 512,
+    "envs": 4,
+    "batch": 256,
+    "epochs": 5,
+    "learning_rate": 0.0002,
+    "log_std": -1.5,
+    "gamma": 0.995,
+    "gae_lambda": 0.95,
+    "clip": 0.15,
+    "target_kl": 0.023
+  },
+  "thresholds": {
+    "fixed_min_rate": 0.8,
+    "support_min_rate": 0.9,
+    "reversal_min_rate": 0.75,
+    "program_min_rate": 0.7,
+    "minimum_seed": 0.6,
+    "terminal_grade5_min_rate": 0.8
+  },
+  "rule": {
+    "hold_ticks": 35,
+    "minimum_ticks": 40,
+    "pitch_deg": 3,
+    "pitch_rate": 0.2,
+    "enter_v": 0.1,
+    "exit_v": 0.065,
+    "minimum_nonzero_goal": 0.025,
+    "maximum_zero_goal": 0.009
+  }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+data/external/heavy_metal_acrobatics/raw/*
+data/external/heavy_metal_acrobatics/metadata/*
+*.part
+results/**/word_qa/
+
+/dist/

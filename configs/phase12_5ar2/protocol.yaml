@@ -1,0 +1,21 @@
+{
+  "baseline": "ab8fe883bcdedb9014aa71dece1f1ad5132c987c",
+  "seed": {"development": 12582241, "validation": 12583283, "test": 12584337, "diagnostic": 12585591, "disturbance": 12586633},
+  "development_seed": 1701,
+  "continuation_seeds": [42, 73, 2026],
+  "boundaries": [0, 32768, 65536, 131072, 196608, 262144],
+  "checkpoints": [0, 32768, 65536, 131072, 196608, 262144, 393216, 524288],
+  "progressive": {
+    "Z-Star": [[0, 0], [-0.05, 0.05], [-0.10, 0.10], [-0.15, 0.15], [-0.20, 0.20], [-0.20, 0.20]],
+    "V-Plus": [[0.20, 0.20], [0.15, 0.20], [0.05, 0.20], [0.00, 0.20], [-0.10, 0.20], [-0.20, 0.20]],
+    "V-Minus": [[-0.20, -0.20], [-0.20, -0.15], [-0.20, -0.05], [-0.20, 0.00], [-0.20, 0.10], [-0.20, 0.20]]
+  },
+  "training": {"quick": 4096, "noise_pilot": 65536, "pilot": 131072, "formal": 524288, "envs": 4,
+    "rollout": 512, "batch": 256, "epochs": 5, "gamma": 0.995, "gae_lambda": 0.95,
+    "log_std": -2.5, "learning_rate": 0.00008, "clip": 0.12, "target_kl": 0.015},
+  "budget_cap": 13631488,
+  "dimensions": {"H-Compact": 32, "estimated_body_velocity_index": 32, "normalized_target_index": 33},
+  "velocity_scale": 0.20,
+  "thresholds": {"strict_support": 0.90, "fixed_nonzero": 0.80, "zero4": 0.80,
+    "parent_max_forgetting": 0.10, "switching": 0.75, "full": 0.70, "worst_seed": 0.60, "final_zero5": 0.80}
+}

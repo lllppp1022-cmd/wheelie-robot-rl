@@ -1,0 +1,984 @@
+{
+  "default": {
+    "swing": "P2",
+    "balance": "Z-Star",
+    "forward": "V-Plus",
+    "reverse": "V-Minus",
+    "terrain": "SP-Terrain",
+    "turn": "Turn-Mirrored",
+    "landing": "SL-P5",
+    "velocity": "A-Extended",
+    "high_obstacle": "SP8-Single"
+  },
+  "policies": {
+    "P2": {
+      "policy_id": "P2",
+      "source_phase": "12.4.3",
+      "checkpoint_path": "models/phase12_4_3/P2/2026/best.zip",
+      "checkpoint_sha256": "19a3d9c70974d7dc46b81cb3e3d5437dc088e85fb1b67fb4041f9266a71bfda4",
+      "parent_policy": "models/phase12_4_2/L2/2026/best.zip",
+      "training_seed": 2026,
+      "training_backend": "learned_reference",
+      "training_steps": 262144,
+      "adapter": "swing",
+      "skill": "swing",
+      "deployment_status": "VERIFIED",
+      "scope": "natural four-wheel starts",
+      "observation_schema": "P2 SwingEnv observation (frozen simulator)",
+      "observation_normalization": "P2 SwingEnv observation (frozen simulator)",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "swing"
+      ],
+      "evidence": "results/phase12_8/systems/episodes.csv",
+      "validation_metrics": null,
+      "test_metrics": "results/phase12_8/systems/episodes.csv",
+      "known_failure_modes": "natural four-wheel starts",
+      "observation_dimension": 7,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 262144,
+      "checkpoint_seed": 2026,
+      "release_path": "models/release/P2.zip"
+    },
+    "Z-Star": {
+      "policy_id": "Z-Star",
+      "source_phase": "12.4.4",
+      "checkpoint_path": "models/phase12_4_4/A01/2026/validation_best.zip",
+      "checkpoint_sha256": "be23017db5ac055afe70118c28be653df3a859fb4292415f34f47e4db3967799",
+      "parent_policy": "0d94ff3be44960e69210abfcf41c1bb4826f9883ab3b39af7b15171ece91b568",
+      "training_seed": 2026,
+      "training_backend": "true",
+      "training_steps": 229376,
+      "adapter": "compact",
+      "skill": "balance",
+      "deployment_status": "VERIFIED",
+      "scope": "zero speed and braking",
+      "observation_schema": "H-Compact 32",
+      "observation_normalization": "H-Compact 32",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "balance"
+      ],
+      "evidence": "results/phase_ad/skill_handover/episodes.csv",
+      "validation_metrics": null,
+      "test_metrics": "results/phase_ad/skill_handover/episodes.csv",
+      "known_failure_modes": "zero speed and braking",
+      "observation_dimension": 32,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 229376,
+      "checkpoint_seed": 2026,
+      "release_path": "models/release/Z-Star.zip"
+    },
+    "V-Plus": {
+      "policy_id": "V-Plus",
+      "source_phase": "12.5A-R",
+      "checkpoint_path": "models/phase12_5ar/fixed_velocity/TP-ZStar/73/positive/validation_best.zip",
+      "checkpoint_sha256": "7dab064973b8ad891087c0206e913d928eb8fa5544cd85eb09a40f3ca1599324",
+      "parent_policy": "ZStar",
+      "training_seed": 73,
+      "training_backend": "true",
+      "training_steps": 65536,
+      "adapter": "fixed",
+      "skill": "forward",
+      "deployment_status": "VERIFIED",
+      "scope": "+0.20 m/s on flat",
+      "observation_schema": "H-Compact + signed estimated speed / 0.35 + trained target / 0.20",
+      "observation_normalization": "H-Compact + signed estimated speed / 0.35 + trained target / 0.20",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "forward"
+      ],
+      "evidence": "results/phase_ad/skill_handover/episodes.csv",
+      "validation_metrics": null,
+      "test_metrics": "results/phase_ad/skill_handover/episodes.csv",
+      "known_failure_modes": "+0.20 m/s on flat",
+      "observation_dimension": 34,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 65536,
+      "checkpoint_seed": 73,
+      "release_path": "models/release/V-Plus.zip"
+    },
+    "V-Minus": {
+      "policy_id": "V-Minus",
+      "source_phase": "12.5A-R",
+      "checkpoint_path": "models/phase12_5ar/fixed_velocity/TP-ZStar/2026/negative/validation_best.zip",
+      "checkpoint_sha256": "f77c7f4238446bd5bc751fdbdc8682a1b1ed8ac8b4eaa9ac0245a80450af7207",
+      "parent_policy": "ZStar",
+      "training_seed": 2026,
+      "training_backend": "true",
+      "training_steps": 262144,
+      "adapter": "fixed",
+      "skill": "reverse",
+      "deployment_status": "VERIFIED",
+      "scope": "-0.20 m/s on flat",
+      "observation_schema": "H-Compact + signed estimated speed / 0.35 + trained target / 0.20",
+      "observation_normalization": "H-Compact + signed estimated speed / 0.35 + trained target / 0.20",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "reverse"
+      ],
+      "evidence": "results/phase_ad/skill_handover/episodes.csv",
+      "validation_metrics": null,
+      "test_metrics": "results/phase_ad/skill_handover/episodes.csv",
+      "known_failure_modes": "-0.20 m/s on flat",
+      "observation_dimension": 34,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 262144,
+      "checkpoint_seed": 2026,
+      "release_path": "models/release/V-Minus.zip"
+    },
+    "SP-Terrain": {
+      "policy_id": "SP-Terrain",
+      "source_phase": "12.7",
+      "checkpoint_path": "models/phase12_7/SP-Terrain/true/1271/validation_best.zip",
+      "checkpoint_sha256": "ca8698b74a39d2e6b6fea8efa2d81776e89866fe762d84b3fd5503cecb7bd108",
+      "parent_policy": "models/phase_ad/A-Main-Error/true/1701/validation_best.zip",
+      "training_seed": 1271,
+      "training_backend": "true",
+      "training_steps": 12288,
+      "adapter": "Single",
+      "skill": "terrain",
+      "deployment_status": "VERIFIED",
+      "scope": "known course and documented layouts",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Single",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Single",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "terrain"
+      ],
+      "evidence": "results/phase12_8/holdout/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 4096,
+          "score": 2.1505030629322106
+        },
+        {
+          "step": 8192,
+          "score": 2.1498722544999
+        },
+        {
+          "step": 12288,
+          "score": 2.1544165188638114
+        },
+        {
+          "step": 16384,
+          "score": 2.1521302733774146
+        },
+        {
+          "step": 131072,
+          "score": 2.151468278921365
+        }
+      ],
+      "test_metrics": "results/phase12_8/holdout/episodes.csv",
+      "known_failure_modes": "known course and documented layouts",
+      "observation_dimension": 35,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 12288,
+      "checkpoint_seed": 1271,
+      "release_development": {
+        "mean_success": 0.65,
+        "episodes": 20
+      },
+      "release_path": "models/release/SP-Terrain.zip"
+    },
+    "SP8-Single": {
+      "policy_id": "SP8-Single",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/Single/true/1281/validation_best.zip",
+      "checkpoint_sha256": "ad083e17cdcde4335dd0923f32b430b1aaa5dca9827ac56c7acaeea1290f150f",
+      "parent_policy": "models/phase12_7/SP-Terrain/true/1271/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 262144,
+      "adapter": "Single",
+      "skill": "terrain",
+      "deployment_status": "LIMITED",
+      "scope": "explicit developed high obstacle configuration",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Single",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Single",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "terrain"
+      ],
+      "evidence": "results/phase12_8/terrain/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.7641000878333385
+        },
+        {
+          "step": 131072,
+          "score": 0.7165892102787579
+        },
+        {
+          "step": 262144,
+          "score": 0.8831709413963078
+        }
+      ],
+      "test_metrics": "results/phase12_8/terrain/episodes.csv",
+      "known_failure_modes": "explicit developed high obstacle configuration",
+      "observation_dimension": 35,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 262144,
+      "checkpoint_seed": 1271,
+      "release_development": {
+        "mean_success": 0.65,
+        "episodes": 20
+      },
+      "release_path": "models/release/SP8-Single.zip"
+    },
+    "Turn-Mirrored": {
+      "policy_id": "Turn-Mirrored",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/Turn/true/1281/131072.zip",
+      "checkpoint_sha256": "817aa45d29acd42c7a34270ac56ffb9871e9e29a8daf1ea1f46114855cdcdb89",
+      "parent_policy": "models/phase12_8/Diff/true/1281/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 131072,
+      "adapter": "Turn-Symmetric",
+      "skill": "turn",
+      "deployment_status": "VERIFIED",
+      "scope": "relative ±30° from rolling double support",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Turn-Symmetric",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Turn-Symmetric",
+      "required_history": 6,
+      "action_mapping": "Phase 12.8 common-scale mix",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "turn"
+      ],
+      "evidence": "results/phase12_8/turn/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.4627256594391638
+        },
+        {
+          "step": 131072,
+          "score": 0.5635102112194021
+        },
+        {
+          "step": 262144,
+          "score": 0.37341153496019835
+        }
+      ],
+      "test_metrics": "results/phase12_8/turn/episodes.csv",
+      "known_failure_modes": "relative ±30° from rolling double support",
+      "observation_dimension": 47,
+      "action_dimension": 2,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 131072,
+      "checkpoint_seed": 1281,
+      "release_development": {
+        "mean_success": 1.0,
+        "episodes": 10
+      },
+      "release_path": "models/release/Turn-Mirrored.zip"
+    },
+    "Turn-Symmetric": {
+      "policy_id": "Turn-Symmetric",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/Turn-Symmetric/true/1281/validation_best.zip",
+      "checkpoint_sha256": "29f5d39d724ccc7529512e9f16314b88422085aaff3463df3c351e6bb3217d73",
+      "parent_policy": "models/phase12_8/Turn/true/1281/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 131072,
+      "adapter": "Turn-Symmetric",
+      "skill": "turn",
+      "deployment_status": "LIMITED",
+      "scope": "experimental expanded steering policy",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Turn-Symmetric",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Turn-Symmetric",
+      "required_history": 6,
+      "action_mapping": "Phase 12.8 common-scale mix",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "turn"
+      ],
+      "evidence": "results/phase12_8/turn/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.7434474112314944
+        },
+        {
+          "step": 131072,
+          "score": 0.8044188585639782
+        }
+      ],
+      "test_metrics": "results/phase12_8/turn/episodes.csv",
+      "known_failure_modes": "experimental expanded steering policy",
+      "observation_dimension": 47,
+      "action_dimension": 2,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 131072,
+      "checkpoint_seed": 1281,
+      "release_development": {
+        "mean_success": 0.0,
+        "episodes": 10
+      },
+      "release_path": "models/release/Turn-Symmetric.zip"
+    },
+    "SP-Landing": {
+      "policy_id": "SP-Landing",
+      "source_phase": "12.7",
+      "checkpoint_path": "models/phase12_7/SP-Landing/true/1271/validation_best.zip",
+      "checkpoint_sha256": "48e17b435ff3af3c6aaae5a02d3919f71f065b54e650cbcbe42b8394fce3e8bc",
+      "parent_policy": "models/phase_ad/SL-True/true/1701/validation_best.zip",
+      "training_seed": 1271,
+      "training_backend": "true",
+      "training_steps": 12288,
+      "adapter": "SL-Frozen",
+      "skill": "landing",
+      "deployment_status": "VERIFIED",
+      "scope": "landing after Z-Star stop",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-Frozen",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-Frozen",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "landing"
+      ],
+      "evidence": "results/phase12_7/exit_missions/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 4096,
+          "score": 0.13636075473814172
+        },
+        {
+          "step": 8192,
+          "score": 0.13740630686751162
+        },
+        {
+          "step": 12288,
+          "score": 0.13909084134205077
+        },
+        {
+          "step": 16384,
+          "score": 0.13859541252255592
+        }
+      ],
+      "test_metrics": "results/phase12_7/exit_missions/episodes.csv",
+      "known_failure_modes": "landing after Z-Star stop",
+      "observation_dimension": 35,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 12288,
+      "checkpoint_seed": 1271,
+      "release_development": {
+        "mean_success": 1.0,
+        "episodes": 5
+      },
+      "release_path": "models/release/SP-Landing.zip"
+    },
+    "SL-P2": {
+      "policy_id": "SL-P2",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/SL-P2/true/1281/validation_best.zip",
+      "checkpoint_sha256": "5a79f26acccee06c2857257b2a187739dcc406c3b9c36d108ac3333d0f4fbc04",
+      "parent_policy": "models/phase12_7/SP-Landing/true/1271/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 131072,
+      "adapter": "SL-P2",
+      "skill": "landing",
+      "deployment_status": "EXPERIMENTAL",
+      "scope": "documented rolling starts only",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-P2",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-P2",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "landing"
+      ],
+      "evidence": "results/phase12_8/landing/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.720570224001691
+        },
+        {
+          "step": 131072,
+          "score": 0.7244796143998181
+        }
+      ],
+      "test_metrics": "results/phase12_8/landing/episodes.csv",
+      "known_failure_modes": "documented rolling starts only",
+      "observation_dimension": 47,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 131072,
+      "checkpoint_seed": 1281,
+      "release_path": "models/release/SL-P2.zip"
+    },
+    "SL-P3": {
+      "policy_id": "SL-P3",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/SL-P3/true/1281/validation_best.zip",
+      "checkpoint_sha256": "a25833fe3167831876f0198034860602281c9dec9d19aadd0bf027a40dc66af5",
+      "parent_policy": "models/phase12_8/SL-P2/true/1281/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 131072,
+      "adapter": "SL-P3",
+      "skill": "landing",
+      "deployment_status": "EXPERIMENTAL",
+      "scope": "documented rolling starts only",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-P3",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-P3",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "landing"
+      ],
+      "evidence": "results/phase12_8/landing/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.7244796143998181
+        },
+        {
+          "step": 131072,
+          "score": 0.7372881778406137
+        }
+      ],
+      "test_metrics": "results/phase12_8/landing/episodes.csv",
+      "known_failure_modes": "documented rolling starts only",
+      "observation_dimension": 47,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 131072,
+      "checkpoint_seed": 1281,
+      "release_development": {
+        "mean_success": 1.0,
+        "episodes": 5
+      },
+      "release_path": "models/release/SL-P3.zip"
+    },
+    "SL-P4": {
+      "policy_id": "SL-P4",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/SL-P4/true/1281/validation_best.zip",
+      "checkpoint_sha256": "72770b108d4f56388b9a97720e4fbf89ab6b679608fc67273c526ccd591a116d",
+      "parent_policy": "models/phase12_8/SL-P3/true/1281/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 0,
+      "adapter": "SL-P4",
+      "skill": "landing",
+      "deployment_status": "LIMITED",
+      "scope": "documented rolling starts only",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-P4",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-P4",
+      "required_history": 6,
+      "action_mapping": "Phase 12.8 common-scale mix",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "landing"
+      ],
+      "evidence": "results/phase12_8/landing/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.7372881817609488
+        },
+        {
+          "step": 131072,
+          "score": 0.7318867352293082
+        }
+      ],
+      "test_metrics": "results/phase12_8/landing/episodes.csv",
+      "known_failure_modes": "documented rolling starts only",
+      "observation_dimension": 59,
+      "action_dimension": 2,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 0,
+      "checkpoint_seed": 1281,
+      "release_development": {
+        "mean_success": 1.0,
+        "episodes": 5
+      },
+      "release_path": "models/release/SL-P4.zip"
+    },
+    "SL-P5": {
+      "policy_id": "SL-P5",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/SL-P5/true/1281/validation_best.zip",
+      "checkpoint_sha256": "972822770feb02549282044f795efca0984b370e2b3b11f60873d73c8d6127da",
+      "parent_policy": "models/phase12_8/SL-P4/true/1281/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 131072,
+      "adapter": "SL-P5",
+      "skill": "landing",
+      "deployment_status": "VERIFIED",
+      "scope": "Only after the registered stationary brake dwell; independent rolling and low-impact success remain limited",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-P5",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-P5",
+      "required_history": 6,
+      "action_mapping": "Phase 12.8 common-scale mix",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "landing"
+      ],
+      "evidence": "results/phase12_8/landing/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.7372881817609488
+        },
+        {
+          "step": 131072,
+          "score": 0.7433031066906274
+        },
+        {
+          "step": 262144,
+          "score": 0.7307377495744407
+        }
+      ],
+      "test_metrics": "results/phase13_0/evaluation.csv and landing_comparison.csv",
+      "known_failure_modes": "documented rolling starts only",
+      "observation_dimension": 59,
+      "action_dimension": 2,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 131072,
+      "checkpoint_seed": 1281,
+      "release_development": {
+        "mean_success": 1.0,
+        "episodes": 5
+      },
+      "release_path": "models/release/SL-P5.zip"
+    },
+    "A-Extended": {
+      "policy_id": "A-Extended",
+      "source_phase": "12.7",
+      "checkpoint_path": "models/phase12_7/A-Extended/true/1271/validation_best.zip",
+      "checkpoint_sha256": "f0b3b37fbbc285c4b4c4e2747b2407f3d0af6e7fb9b79a480595e560fea7c397",
+      "parent_policy": "models/phase12_7/A2/true/1271/validation_best.zip",
+      "training_seed": 1271,
+      "training_backend": "true",
+      "training_steps": 12288,
+      "adapter": "Single",
+      "skill": "velocity",
+      "deployment_status": "EXPERIMENTAL",
+      "scope": "signed speed command up to ±0.60 m/s",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Single",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Single",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "velocity"
+      ],
+      "evidence": "results/phase12_8/velocity/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 4096,
+          "score": 0.8798751945082081
+        },
+        {
+          "step": 8192,
+          "score": 0.8689085057718201
+        },
+        {
+          "step": 12288,
+          "score": 0.893554058244345
+        },
+        {
+          "step": 16384,
+          "score": 0.8914214605128302
+        },
+        {
+          "step": 147456,
+          "score": 0.765364750972363
+        },
+        {
+          "step": 278528,
+          "score": 0.7309984474902711
+        },
+        {
+          "step": 409600,
+          "score": 0.8715928293198721
+        },
+        {
+          "step": 524288,
+          "score": 0.8764737456775324
+        }
+      ],
+      "test_metrics": "results/phase12_8/velocity/episodes.csv",
+      "known_failure_modes": "signed speed command up to ±0.60 m/s",
+      "observation_dimension": 35,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 12288,
+      "checkpoint_seed": 1271,
+      "release_path": "models/release/A-Extended.zip"
+    },
+    "A2": {
+      "policy_id": "A2",
+      "source_phase": "12.7",
+      "checkpoint_path": "models/phase12_7/A2/true/1271/validation_best.zip",
+      "checkpoint_sha256": "50284d6e527abe9766b3a6bcdf5b8d348c6f1978fc4f1f896fb5ae03be7c9872",
+      "parent_policy": "models/phase12_7/A1/true/1271/validation_best.zip",
+      "training_seed": 1271,
+      "training_backend": "true",
+      "training_steps": 16384,
+      "adapter": "Single",
+      "skill": "velocity",
+      "deployment_status": "EXPERIMENTAL",
+      "scope": "signed speed command up to ±0.60 m/s",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Single",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Single",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "velocity"
+      ],
+      "evidence": "results/phase12_8/velocity/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 4096,
+          "score": 0.8211550042340493
+        },
+        {
+          "step": 8192,
+          "score": 0.8246305220645774
+        },
+        {
+          "step": 12288,
+          "score": 0.8848896812741809
+        },
+        {
+          "step": 16384,
+          "score": 0.8866690260021928
+        },
+        {
+          "step": 131072,
+          "score": 0.7676019303888758
+        }
+      ],
+      "test_metrics": "results/phase12_8/velocity/episodes.csv",
+      "known_failure_modes": "signed speed command up to ±0.60 m/s",
+      "observation_dimension": 35,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 16384,
+      "checkpoint_seed": 1271,
+      "release_path": "models/release/A2.zip"
+    },
+    "SP8-Diff": {
+      "policy_id": "SP8-Diff",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/Diff/true/1281/validation_best.zip",
+      "checkpoint_sha256": "cef4ee8fc99b40374db900621a46a8bd91d50b560e0b29a6872aac7069f861d0",
+      "parent_policy": "models/phase12_7/SP-Terrain/true/1271/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 262144,
+      "adapter": "Diff",
+      "skill": "terrain",
+      "deployment_status": "EXPERIMENTAL",
+      "scope": "lateral differential terrain research",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Diff",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant Diff",
+      "required_history": 6,
+      "action_mapping": "Phase 12.8 common-scale mix",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "terrain"
+      ],
+      "evidence": "results/phase12_8/holdout/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.8318815253354473
+        },
+        {
+          "step": 16384,
+          "score": 0.7736573112816411
+        },
+        {
+          "step": 131072,
+          "score": 0.7945351791132529
+        },
+        {
+          "step": 262144,
+          "score": 0.9003888440940702
+        }
+      ],
+      "test_metrics": "results/phase12_8/holdout/episodes.csv",
+      "known_failure_modes": "lateral differential terrain research",
+      "observation_dimension": 47,
+      "action_dimension": 2,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 262144,
+      "checkpoint_seed": 1281,
+      "release_path": "models/release/SP8-Diff.zip"
+    },
+    "SP8-DR": {
+      "policy_id": "SP8-DR",
+      "source_phase": "12.8",
+      "checkpoint_path": "models/phase12_8/DR/true/1281/validation_best.zip",
+      "checkpoint_sha256": "7f7396d32e250905346c9f9d34be02198ea313ab01d83c4a5ceee001e694d6c2",
+      "parent_policy": "models/phase12_8/Diff/true/1281/validation_best.zip",
+      "training_seed": 1281,
+      "training_backend": "true",
+      "training_steps": 131072,
+      "adapter": "DR",
+      "skill": "terrain",
+      "deployment_status": "EXPERIMENTAL",
+      "scope": "lateral differential terrain research",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant DR",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant DR",
+      "required_history": 6,
+      "action_mapping": "Phase 12.8 common-scale mix",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "terrain"
+      ],
+      "evidence": "results/phase12_8/holdout/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 0,
+          "score": 0.2229903873037228
+        },
+        {
+          "step": 131072,
+          "score": 0.2265366494448453
+        }
+      ],
+      "test_metrics": "results/phase12_8/holdout/episodes.csv",
+      "known_failure_modes": "lateral differential terrain research",
+      "observation_dimension": 47,
+      "action_dimension": 2,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 131072,
+      "checkpoint_seed": 1281,
+      "release_path": "models/release/SP8-DR.zip"
+    },
+    "SL-True": {
+      "policy_id": "SL-True",
+      "source_phase": "12.6 AD",
+      "checkpoint_path": "models/phase_ad/SL-True/true/1701/validation_best.zip",
+      "checkpoint_sha256": "b6912555d8785dabb2755b299024874d7e33aaf5d8c5f0be8868b74924facb3d",
+      "parent_policy": "random",
+      "training_seed": 1701,
+      "training_backend": "true",
+      "training_steps": 131072,
+      "adapter": "SL-Frozen",
+      "skill": "landing",
+      "deployment_status": "LIMITED",
+      "scope": "historical planar baseline",
+      "observation_schema": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-Frozen",
+      "observation_normalization": "H-Compact + estimated speed, target, and error / 0.60; Spatial variant SL-Frozen",
+      "required_history": 6,
+      "action_mapping": "shared signed command",
+      "compatible_robot_model": [
+        "3d"
+      ],
+      "compatible_actuator_backends": [
+        "true"
+      ],
+      "supported_tasks": [
+        "landing"
+      ],
+      "evidence": "results/phase_ad/soft_landing/episodes.csv",
+      "validation_metrics": [
+        {
+          "step": 131072,
+          "score": 0.6218869942258929
+        },
+        {
+          "step": 262144,
+          "score": 0.619326261367412
+        }
+      ],
+      "test_metrics": "results/phase_ad/soft_landing/episodes.csv",
+      "known_failure_modes": "historical planar baseline",
+      "observation_dimension": 35,
+      "action_dimension": 1,
+      "network_architecture": [
+        128,
+        128
+      ],
+      "checkpoint_steps": 131072,
+      "checkpoint_seed": 1701,
+      "release_path": "models/release/SL-True.zip"
+    }
+  },
+  "actuators": {
+    "V1": {
+      "origin": "models/phase12_2/reference/b_roll10.pt",
+      "release_path": "models/release/actuator_V1.pt",
+      "sha256": "adc0f81c074d6cf54064a867773002bcbe05af60b27289770408d456c93fcf8c",
+      "deployment": "EXPERIMENTAL"
+    },
+    "V2": {
+      "origin": "models/phase12_4_3/actuator/learned_b_v2.pt",
+      "release_path": "models/release/actuator_V2.pt",
+      "sha256": "4c3b7cf49ea4f35956ca2b723d423201d4c4f33ded309f787c43b5ca1c4cb21e",
+      "deployment": "EXPERIMENTAL"
+    }
+  },
+  "release_training_steps": 0
+}

@@ -1,0 +1,26 @@
+{
+  "version": "phase12.4-v3",
+  "seeds": [42, 73, 2026],
+  "balance_seed_rule": "equal_training_seed",
+  "development_seed": 421044,
+  "holdout_seed": 140473,
+  "robustness_seed": 564426,
+  "pilot_seed": 1204,
+  "swing_seconds": 6.0,
+  "formal_timesteps": 393216,
+  "pilot_timesteps": 131072,
+  "control_dt": 0.02,
+  "observation": {"pitch_rad": 0.52, "rate_rad_s": 1.6, "wheel_rad_s": 24.0, "stride": 3, "clip": 10},
+  "contact": {"lift_m": 0.002, "support_ticks": 3, "unload_N": 2.0, "airborne_ticks": 10},
+  "safety": {"pitch_deg": [-18, 65], "roll_deg": 14, "velocity_m_s": 3.0, "travel_m": 12},
+  "reward": {"progress": 9.0, "momentum": 0.50, "rear_transfer": 0.17, "unload": 0.012, "front_support": 0.018, "first_lift": 0.8, "first_support": 2.0, "first_momentum": 1.6, "lift_rate": 0.055, "capture": 14.0, "verified": 10.0, "verification_failure": 9.0, "failure": 6.0, "timeout": 3.0, "action": 0.002, "slew": 0.003, "travel": 0.004, "clock": 0.018, "gamma": 0.99},
+  "curriculum": [
+    {"tilt_deg": [20, 27], "ground_fraction": 0.28, "speed": 0.06, "rate": 0.38, "rolling_start_m_s": 0.73},
+    {"tilt_deg": [11, 24], "ground_fraction": 0.50, "speed": 0.10, "rate": 0.35, "rolling_start_m_s": 0.78},
+    {"tilt_deg": [5, 21], "ground_fraction": 0.72, "speed": 0.09, "rate": 0.26, "rolling_start_m_s": 0.43},
+    {"tilt_deg": [0, 0], "ground_fraction": 1, "speed": 0.050, "rate": 0}
+  ],
+  "course_gate": {"success": 0.60, "strict_capture": 0.38, "streak": 2},
+  "ppo": {"hidden": [128,128], "log_std": -0.22, "num_envs": 8, "rollout": 256, "batch": 256, "epochs": 5, "lr": 0.0003, "clip": 0.20, "lambda": 0.95, "max_grad": 0.5, "vf": 0.5, "validation_interval": 32768},
+  "evaluation": {"trajectories": 20, "nominal_handover": 30, "dev_handover": 110, "sweep_cases": 6, "support_target": 0.9, "capture_target": 0.8, "conditional_capture_target": 0.9, "long_target": 0.8}
+}

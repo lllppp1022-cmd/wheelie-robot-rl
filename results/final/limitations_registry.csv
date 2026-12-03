@@ -1,0 +1,7 @@
+功能,实际结果,状态,成熟度,证据
+左转 45°,功能 0/5，严格 0/5,FAIL,EXPERIMENTAL,results/phase13_0/evaluation.csv
+右转 45°,功能 0/5，严格 0/5,FAIL,EXPERIMENTAL,results/phase13_0/evaluation.csv
+历史组合地形,功能 20/20，严格 9/20,PARTIAL,LIMITED,results/phase13_0/evaluation.csv
+直接转向与越障,功能 0/20，严格 0/20,FAIL,UNSUPPORTED,results/phase13_0/evaluation.csv
+含平坦接近段的转向越障,功能 20/20，严格 12/20,PARTIAL,LIMITED,results/phase13_0/staged_evaluation.csv
+低冲击主动着陆,0/20,FAIL,EXPERIMENTAL,results/phase13_0/evaluation.csv

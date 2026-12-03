@@ -1,0 +1,53 @@
+{
+  "version": "phase12.4-development-capture-v1",
+  "method": "largest independent development count at >=90% 10 s capture",
+  "population": 48,
+  "selected": {
+    "rule_id": 0,
+    "candidates": 13,
+    "success_10": 10,
+    "rate": 0.7692307692307693
+  },
+  "rule": {
+    "pitch_min_deg": 22.0,
+    "pitch_max_deg": 38.0,
+    "rate_min": -0.95,
+    "rate_max": 1.6,
+    "speed_max": 0.42,
+    "max_pending": 0.62,
+    "max_reference": 10.0,
+    "dwell": 2
+  },
+  "candidates": [
+    {
+      "pitch_min_deg": 22.0,
+      "pitch_max_deg": 38.0,
+      "rate_min": -0.95,
+      "rate_max": 1.6,
+      "speed_max": 0.42,
+      "max_pending": 0.62,
+      "max_reference": 10.0,
+      "dwell": 2
+    },
+    {
+      "pitch_min_deg": 25.0,
+      "pitch_max_deg": 38.0,
+      "rate_min": -0.95,
+      "rate_max": 1.35,
+      "speed_max": 0.34,
+      "max_pending": 0.45,
+      "max_reference": 8.0,
+      "dwell": 2
+    },
+    {
+      "pitch_min_deg": 28.0,
+      "pitch_max_deg": 36.0,
+      "rate_min": -0.85,
+      "rate_max": 1.15,
+      "speed_max": 0.27,
+      "max_pending": 0.25,
+      "max_reference": 5.0,
+      "dwell": 2
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "mode": "ideal", "omega_max": 24.0, "torque_max": 6.0, "kp": 0.22, "kd": 0.001,
+  "derivative_tau": 0.04, "wheel_damping": 0.008, "history_points": 30, "history_stride": 3
+}

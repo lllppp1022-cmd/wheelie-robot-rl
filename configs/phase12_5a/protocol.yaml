@@ -1,0 +1,58 @@
+{
+  "parent": "add04ca",
+  "seed": {
+    "training": 12501001,
+    "development": 12502001,
+    "validation": 12503001,
+    "test": 12504001,
+    "diagnostics": 12505001,
+    "disturbance": 12506001
+  },
+  "benchmark_goals": [
+    -0.2,
+    -0.1,
+    0.1,
+    0.2
+  ],
+  "interpolation_goals": [
+    -0.15,
+    -0.05,
+    0.05,
+    0.15
+  ],
+  "scale_target": 0.2,
+  "scale_speed": 0.35,
+  "ppo": {
+    "pilot": 65536,
+    "formal": 262144,
+    "consolidation": 65536,
+    "rollout": 256,
+    "batch": 256,
+    "epochs": 5,
+    "learning_rate": 0.00007,
+    "gamma": 0.995,
+    "clip": 0.12,
+    "target_kl": 0.02,
+    "moderate_log_std": -2.05,
+    "environments": 4
+  },
+  "course": {
+    "zero_probability": 0.3,
+    "episode_s": [
+      10,
+      14,
+      16,
+      20,
+      24,
+      30
+    ],
+    "fraction": [
+      0,
+      0.1,
+      0.27,
+      0.46,
+      0.64,
+      0.81
+    ]
+  }
+}

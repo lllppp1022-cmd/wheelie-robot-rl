@@ -1,0 +1,22 @@
+{
+  "version": "wr20-v1",
+  "gravity": 9.81,
+  "dt": 0.002,
+  "control_dt": 0.02,
+  "wheelbase": 0.4,
+  "track": 0.415,
+  "radius": 0.1,
+  "wheel_width": 0.065,
+  "wheel_mass": 0.75,
+  "chassis_mass": 8.0,
+  "chassis_com": [0.055, 0.0, 0.125],
+  "chassis_inertia": [0.10, 0.22, 0.30],
+  "chassis_box_center": [0.0, 0.0, 0.127],
+  "chassis_size": [0.60, 0.35, 0.15],
+  "ballast_mass": 9.0,
+  "ballast": [0.205, 0.0, 0.22],
+  "ballast_size": [0.13, 0.23, 0.14],
+  "friction": [0.90, 0.004, 0.0002],
+  "solref": [0.012, 1.0],
+  "solimp": [0.92, 0.97, 0.001, 0.5, 2.0]
+}

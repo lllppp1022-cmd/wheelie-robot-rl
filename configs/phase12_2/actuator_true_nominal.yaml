@@ -1,0 +1,12 @@
+{
+  "version": "true-v1",
+  "delay": 0.060,
+  "deadzone": 0.06,
+  "valve_tau": 0.045,
+  "rise_tau": 0.075,
+  "fall_tau": 0.120,
+  "reverse_tau": 0.150,
+  "shape": 1.5,
+  "omega_max": 24.0,
+  "random_ranges": {}
+}

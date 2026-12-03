@@ -1,0 +1,6 @@
+phase,steps,runs,source
+12.5A-R2,10510336,34,results/phase12_5ar2/training_budget_ledger.csv
+12.5–12.6 AD,10485760,37,results/phase_ad/training_budget_ledger.csv
+12.7,2588672,30,results/phase12_7/training_budget_ledger.csv
+12.8,4980736,34,results/phase12_8/training_budget_ledger.csv
+13.0,0,0,run_phase13_0.py

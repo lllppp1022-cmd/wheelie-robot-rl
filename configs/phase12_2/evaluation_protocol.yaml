@@ -1,0 +1,18 @@
+{
+  "version": "phase12.2-v1",
+  "seeds": [42, 73, 2026],
+  "split_seeds": {"train": 2882, "validation": 5101, "test": 6781, "excitation": 9307, "mechanical": 10091, "actuator": 11807, "transition": 14243},
+  "pilot_minutes": 6.0,
+  "full_minutes": 61.0,
+  "history": 30,
+  "stride": 3,
+  "epochs": 65,
+  "patience": 12,
+  "batch": 4096,
+  "lr": 0.001,
+  "horizons": [1, 5, 10, 25, 50, 250, 500],
+  "evaluation_start_stride": 125,
+  "balance_initial_cases": 20,
+  "thresholds": {"one_step_rmse": 0.48, "rollout_50_rmse": 1.2, "zero_bias": 0.4, "balance_success_gap": 0.15, "landing_contact_s": 0.035, "landing_impulse_fraction": 0.20, "wheelie_support_s": 0.5},
+  "models": {"A": [], "B": [], "C": ["pitch", "pitch_rate", "imu_ax"]}
+}
